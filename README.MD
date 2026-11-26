@@ -2,7 +2,7 @@
 
 Sistema em Python para registrar o desempenho em sessões de Fórmula 1 no circuito de Interlagos, com as operações de incluir, consultar, alterar e excluir (CRUD).
 
-> 📚 **Projeto de estudo** desenvolvido no início da faculdade para praticar listas, funções, repetição e arquivos. Ainda está em desenvolvimento e deve ganhar novas funcionalidades.
+> 📚 **Projeto de estudo** Acadêmico para praticar listas, funções, repetição e arquivos. Ainda está em desenvolvimento e deve ganhar novas funcionalidades.
 
 ## ▶️ Como rodar
 
